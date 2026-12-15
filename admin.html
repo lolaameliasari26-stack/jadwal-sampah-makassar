@@ -1,0 +1,12 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin - Jadwal Sampah</title><link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head><body>
+<header><a class="logo" href="index.html">SampahTa' Admin</a><button class="btn" id="out" hidden>Keluar</button></header>
+<main>
+<p class="warn">Login ini hanya demo dan <b>tidak aman untuk produksi</b>. Data tersimpan di browser ini saja.</p>
+<form id="login" class="card"><img class="art" src="img/kota.svg" alt=""><h1>Masuk admin</h1><label>Nama pengguna<input name="u" required></label><label>Kata sandi<input name="p" type="password" required></label><p>Akun demo: admin / admin123</p><p id="err" role="alert"></p><button class="btn">Masuk</button></form>
+<div id="dash" hidden>
+<div class="banner"><h1>Pantauan penjemputan</h1><p>Organik, anorganik, residu: pantau semuanya hari ini.</p></div><div id="stats" class="grid"></div>
+<p id="msg" role="status"></p>
+<h2>Jadwal</h2><form id="fs" class="card filter"></form><div id="ts" class="scroll"></div>
+<h2>Lokasi penjemputan</h2><form id="fl" class="card filter"></form><div id="tl" class="scroll"></div><h2>Harga layanan</h2><form id="fh" class="card filter"></form><div id="th" class="scroll"></div><h2>Contact person</h2><form id="fc" class="card filter"></form><div id="tc" class="scroll"></div><h2>Pengumuman</h2><form id="fp" class="card filter"></form><div id="tp" class="scroll"></div>
+</div></main>
+<script src="js/data.js"></script><script src="js/admin.js"></script></body></html>

@@ -1,0 +1,21 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jadwal Sampah Makassar</title><link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head><body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<header><a class="logo" href="#top">SampahTa' Makassar</a><nav><a href="dashboard.html">Dashboard</a><a href="#jadwal">Jadwal</a><a href="#lokasi">Lokasi</a><a href="#harga">Harga</a><a href="#kontak">Kontak</a><a href="#info">Pengumuman</a><a href="#tentang">Tentang</a></nav><a class="btn" href="#jadwal">Cek jadwal</a></header>
+<main id="top">
+<section class="hero banner"><div><h1>Tahu kapan truk sampah datang ke lorong Anda</h1><p>Cek jadwal penjemputan per kecamatan di Makassar. Pantau statusnya sebelum mengeluarkan sampah.</p><a class="btn" href="#jadwal">Cek jadwal</a></div><aside class="card" id="next" aria-live="polite">Memuat…</aside></section>
+<section id="pilah"><h2>Tiga pilar pilah sampah</h2><div class="grid">
+<div class="pilar Organik"><img src="img/organik.svg" alt="Tong sampah organik" width="200" height="190"><h3>Organik</h3><p>Sisa makanan, kulit buah, tulang ikan, daun. Bisa jadi kompos.</p></div>
+<div class="pilar Anorganik"><img src="img/anorganik.svg" alt="Tong sampah anorganik" width="200" height="190"><h3>Anorganik</h3><p>Botol, kaleng, kardus, kertas bersih. Keringkan lalu daur ulang.</p></div>
+<div class="pilar Residu"><img src="img/residu.svg" alt="Tong sampah residu" width="200" height="190"><h3>Residu</h3><p>Popok, pembalut, tisu kotor, puntung rokok. Sulit didaur ulang.</p></div></div>
+<div class="card game"><h3>Tebak tempatnya</h3><p id="soal"></p><div id="pilih"></div><p id="hasil" role="status"></p></div></section>
+<section><h2>Manfaat</h2><div class="grid"><div><h3>Jadwal per wilayah</h3><p>Saring berdasarkan kecamatan dan hari.</p></div><div><h3>Status jemputan</h3><p>Terjadwal, dalam perjalanan, selesai, atau tertunda.</p></div><div><h3>Pilah dengan tepat</h3><p>Jenis sampah tertulis di tiap jadwal.</p></div></div></section>
+<section id="jadwal"><h2>Jadwal penjemputan</h2><p>Data contoh, bukan jadwal resmi pemerintah.</p><div class="filter"><label>Kecamatan<select id="fk"></select></label><label>Hari<select id="fh"></select></label></div><div id="list" class="grid" aria-live="polite">Memuat…</div></section>
+<section id="lokasi"><h2>Lokasi penjemputan</h2><p>Titik contoh. Peta menunjukkan wilayah Makassar.</p><iframe title="Peta Makassar" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=119.36%2C-5.22%2C119.54%2C-5.07&amp;layer=mapnik"></iframe><div id="titik" class="grid"></div></section>
+<section id="harga"><h2>Harga layanan</h2><p>Tarif simulasi, bukan retribusi resmi.</p><div id="tarif" class="grid"></div></section>
+<section id="kontak"><h2>Contact person</h2><p>Nama dan nomor di bawah hanya contoh.</p><div id="orang" class="grid"></div></section>
+<section id="info"><h2>Pengumuman</h2><div id="posts" class="grid">Memuat…</div></section>
+<section id="tentang"><h2>Tentang kami</h2><p>Proyek demo untuk membantu warga kota menyiapkan sampah tepat waktu, agar tidak menumpuk di depan rumah.</p></section>
+<section><h2>Kata warga</h2><p>Testimoni rekaan untuk demonstrasi, bukan ulasan terverifikasi.</p><div class="grid"><blockquote>“Saya tidak lagi menaruh sampah terlalu pagi.”<cite>Ibu Rahma, warga Rappocini</cite></blockquote><blockquote>“Warga lebih mudah diingatkan lewat satu halaman.”<cite>Pak Arif, ketua RT Tamalanrea</cite></blockquote><blockquote>“Sampah warung bisa disiapkan sesuai hari.”<cite>Dewi, pemilik warung di Panakkukang</cite></blockquote></div></section>
+</main>
+<footer><nav><a href="#jadwal">Jadwal</a> <a href="#info">Pengumuman</a> <a href="admin.html">Admin</a></nav><p>Kontak: halo@contoh.id (ganti dengan kontak Anda)</p><p>© 2026 SampahTa' Makassar</p></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script><script src="js/data.js"></script><script src="js/public.js"></script><script src="js/extra.js"></script><script src="js/game.js"></script><script src="js/motion.js"></script></body></html>

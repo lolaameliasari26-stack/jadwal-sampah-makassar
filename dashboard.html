@@ -1,0 +1,9 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dashboard Pemantauan</title><link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head><body>
+<header><a class="logo" href="index.html">SampahTa' Makassar</a><nav><a href="index.html">Beranda</a><a href="index.html#lokasi">Lokasi</a><a href="index.html#harga">Harga</a><a href="index.html#kontak">Kontak</a><a href="admin.html">Admin</a></nav></header>
+<main class="dash">
+<div class="top"><div><h1>Dashboard Sampah Makassar</h1><p id="tgl"></p><div id="angka" class="kpi"></div></div><img src="img/kota.svg" alt="Ilustrasi kota pesisir dan truk sampah"></div>
+<div class="filter bar-filter"><label>Kecamatan<select id="fk"></select></label><label>Jenis<select id="fj"></select></label></div>
+<div id="pilar" class="grid"></div>
+<div class="grid"><div class="card"><h2>Jadwal per hari</h2><div id="garis"></div></div><div class="card"><h2>Menurut jenis</h2><div id="d1" class="donat"></div></div><div class="card"><h2>Menurut status</h2><div id="d2" class="donat"></div></div></div>
+<h2>Jemputan hari ini</h2><div id="hari" class="card scroll"></div></main>
+<script src="js/data.js"></script><script src="js/dashboard.js"></script></body></html>
